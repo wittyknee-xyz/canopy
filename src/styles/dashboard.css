@@ -1,0 +1,252 @@
+.dashboard {
+  padding: 40px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  height: 100vh;
+}
+
+/* Header */
+.dash-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dash-header-left {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.dash-title {
+  font-family: var(--font-ui);
+  font-size: 36px;
+  font-weight: 400;
+  letter-spacing: -1px;
+  color: var(--text-primary);
+}
+
+.dash-subtitle {
+  font-family: var(--font-ui);
+  font-size: 13px;
+  color: var(--text-tertiary);
+}
+
+.dash-header-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-primary {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  background: var(--text-primary);
+  color: var(--white);
+  font-family: var(--font-ui);
+  font-size: 12px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background: #1a1a1a;
+}
+
+.btn-primary svg {
+  color: var(--white);
+}
+
+.btn-ghost {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-ghost span {
+  font-family: var(--font-ui);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.btn-ghost:hover span {
+  color: var(--text-primary);
+}
+
+/* Metrics */
+.metrics-row {
+  display: flex;
+  background: var(--border);
+  gap: 1px;
+}
+
+.metric-card {
+  flex: 1;
+  background: var(--card-bg);
+  padding: 24px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.metric-value {
+  font-size: 32px;
+  color: var(--text-primary);
+}
+
+/* Issues */
+.issues-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.issues-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 16px;
+}
+
+.issues-link {
+  font-family: var(--font-ui);
+  font-size: 12px;
+  color: var(--text-tertiary);
+  cursor: pointer;
+}
+
+.issues-link:hover {
+  color: var(--text-secondary);
+}
+
+.issue-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 0;
+  border-top: 1px solid var(--border);
+}
+
+.issue-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.issue-severity {
+  width: 8px;
+  height: 8px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.issue-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.issue-title {
+  font-family: var(--font-ui);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.issue-meta {
+  font-family: var(--font-ui);
+  font-size: 12px;
+  color: var(--text-tertiary);
+}
+
+.issue-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.issue-action-primary {
+  font-family: var(--font-ui);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.issue-action-primary:hover {
+  opacity: 0.8;
+}
+
+.issue-action-secondary {
+  font-family: var(--font-ui);
+  font-size: 12px;
+  color: var(--text-tertiary);
+  cursor: pointer;
+}
+
+.issue-action-secondary:hover {
+  color: var(--text-secondary);
+}
+
+/* Bottom Row */
+.bottom-row {
+  display: flex;
+  background: var(--border);
+  gap: 1px;
+  flex: 1;
+  min-height: 0;
+}
+
+.health-trend {
+  flex: 1;
+  background: var(--card-bg);
+  padding: 24px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.health-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  flex: 1;
+}
+
+.health-bar {
+  flex: 1;
+}
+
+.categories-panel {
+  width: 320px;
+  background: var(--card-bg);
+  padding: 24px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.category-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.category-label {
+  font-family: var(--font-ui);
+  font-size: 13px;
+  color: var(--text-primary);
+}
+
+.category-value {
+  font-size: 13px;
+  color: var(--text-primary);
+}

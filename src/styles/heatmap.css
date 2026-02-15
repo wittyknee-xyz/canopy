@@ -1,0 +1,256 @@
+.heatmap {
+  padding: 40px 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  height: 100vh;
+}
+
+/* Header */
+.heatmap-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.heatmap-header-left {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.heatmap-title {
+  font-family: var(--font-ui);
+  font-size: 36px;
+  font-weight: 400;
+  letter-spacing: -1px;
+  color: var(--text-primary);
+}
+
+.heatmap-subtitle {
+  font-family: var(--font-ui);
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+/* Legend */
+.hm-legend {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.hm-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.hm-legend-dot {
+  width: 10px;
+  height: 10px;
+  flex-shrink: 0;
+}
+
+.hm-legend-label {
+  font-family: var(--font-ui);
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+/* Body */
+.heatmap-body {
+  display: flex;
+  gap: 32px;
+  flex: 1;
+  min-height: 0;
+}
+
+.heatmap-grid-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  overflow-y: auto;
+}
+
+.heatmap-category {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Grid */
+.hm-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.hm-cell {
+  width: 108px;
+  height: 64px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  transition: opacity 150ms ease;
+}
+
+.hm-cell:hover {
+  opacity: 0.85;
+}
+
+.hm-cell.selected {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.hm-cell-name {
+  font-family: var(--font-ui);
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.hm-cell-count {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* Detail Panel */
+.hm-detail {
+  width: 320px;
+  background: var(--card-bg);
+  border-left: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  overflow-y: auto;
+}
+
+.hm-detail-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--border);
+}
+
+.hm-detail-header-left {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hm-detail-name {
+  font-family: var(--font-ui);
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.hm-detail-instances {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.hm-detail-badge {
+  padding: 4px 10px;
+}
+
+.hm-detail-badge span {
+  font-family: var(--font-ui);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: var(--card-bg);
+}
+
+/* Usage section */
+.hm-detail-section {
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.hm-detail-usage {
+  border-bottom: 1px solid var(--border);
+}
+
+.hm-usage-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hm-usage-row.dimmed {
+  color: var(--text-secondary);
+}
+
+.hm-usage-page {
+  font-family: var(--font-ui);
+  font-size: 13px;
+  color: inherit;
+}
+
+.hm-usage-row:not(.dimmed) .hm-usage-page {
+  color: var(--text-primary);
+}
+
+.hm-usage-count {
+  font-size: 13px;
+  color: inherit;
+}
+
+.hm-usage-row:not(.dimmed) .hm-usage-count {
+  color: var(--text-primary);
+}
+
+/* Rogues section */
+.hm-rogue-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hm-rogue-label {
+  font-family: var(--font-ui);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: var(--accent);
+}
+
+.hm-rogue-count {
+  font-size: 11px;
+  color: var(--accent);
+}
+
+.hm-rogue-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px 12px;
+  border-left: 2px solid var(--border);
+}
+
+.hm-rogue-item.accent {
+  background: var(--accent-bg);
+  border-left-color: var(--accent);
+}
+
+.hm-rogue-name {
+  font-family: var(--font-ui);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.hm-rogue-path {
+  font-size: 11px;
+  color: var(--text-tertiary);
+}

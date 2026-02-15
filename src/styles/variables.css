@@ -1,0 +1,19 @@
+:root {
+  --bg: #FCFCFA;
+  --border: #E5E5E5;
+  --sidebar-bg: #0D0D0D;
+  --sidebar-hover: #1A1A1A;
+  --sidebar-active: #252525;
+  --text-primary: #0D0D0D;
+  --text-secondary: #666666;
+  --text-tertiary: #999999;
+  --accent: #E07A35;
+  --accent-bg: #FFF7ED;
+  --white: #FFFFFF;
+  --card-bg: #FCFCFA;
+  --font-ui: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --sidebar-collapsed: 64px;
+  --sidebar-expanded: 240px;
+  --transition-speed: 280ms;
+}
